@@ -1,0 +1,22 @@
+# Build output
+build/
+app/build/
+.gradle/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Android Studio and local machine files
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# Signing keys: never commit these
+*.jks
+*.keystore
+
+# Captured media from testing
+*.dng
+*.jpg
+*.mp4
