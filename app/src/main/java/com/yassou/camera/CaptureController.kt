@@ -38,6 +38,10 @@ import java.util.Locale
 import java.util.concurrent.ExecutorService
 import java.util.concurrent.Executors
 import java.util.concurrent.RejectedExecutionException
+import android.graphics.Color
+import kotlin.math.max
+import kotlin.math.min
+import kotlin.math.pow
 
 enum class PhotoMode(val label: String) {
     MP_12("12MP"),
